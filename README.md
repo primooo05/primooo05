@@ -7,7 +7,7 @@
       <img src="./github-metrics.svg" width="100%" alt="Isometric Contribution Calendar" />
     </td>
     <td width="35%" valign="top">
-      <img src="./gambol.gif" width="100%" alt="Gumball Animation" />
+      <img src="./tape_recorder.gif" width="100%" alt="Gumball Animation" />
         <h1>Languages</h1>
         <p align="center">
           <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
